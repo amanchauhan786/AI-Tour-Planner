@@ -1,6 +1,5 @@
-Of course. Here is a more elaborate and detailed README file for your **VIHARA - AI Tour Planner** project, incorporating the comprehensive information from the project report you provided. This version is designed to be a thorough showcase for your GitHub profile.
-
 # VIHARA - AI Tour Planner
+<img width="1911" height="851" alt="image" src="https://github.com/user-attachments/assets/95bde825-2eca-4ef3-9118-fc56ff5d6dd8" />
 
 **Live Demo:** **[vihara-ai-tour-planner.vercel.app](https://vihara-ai-tour-planner.vercel.app/)**
 
